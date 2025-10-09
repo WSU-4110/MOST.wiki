@@ -12,5 +12,6 @@
 * Justin will work on nuanced on features (feedback system & question numbers)
 * Khaliph will focus on current pages for GUI development
 * Wei & Ben will start implement SQLite database for saving flashcard sets & quiz questions
+* John will flesh out GUI and functionality for flashcard sets
 
 
