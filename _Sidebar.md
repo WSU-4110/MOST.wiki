@@ -21,4 +21,6 @@
 * [Scrum Meeting 7 (10/28)](https://github.com/WSU-4110/MOST/wiki/Scrum-Meeting-7-(10%E2%80%9028))
 * [Scrum Meeting 8 (11/4)](https://github.com/WSU-4110/MOST/wiki/Scrum-Meeting-8-(11%E2%80%904))
 * [Scrum Meeting 9 (11/11)](https://github.com/WSU-4110/MOST/wiki/Scrum-Meeting-9-(11%E2%80%9011))
+* [Scrum Meeting 10 (11/18)](https://github.com/WSU-4110/MOST/wiki/Scrum-Meeting-9-(11%E2%80%9018))
+
 
